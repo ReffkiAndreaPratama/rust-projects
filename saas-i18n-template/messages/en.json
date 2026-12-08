@@ -1,0 +1,132 @@
+{
+  "Metadata": {
+    "title": "Acme SaaS - Build faster, grow smarter",
+    "description": "A modern SaaS template with multi-language support, ready for your next product."
+  },
+  "Nav": {
+    "features": "Features",
+    "pricing": "Pricing",
+    "dashboard": "Dashboard",
+    "login": "Log in",
+    "register": "Get started",
+    "brand": "Acme"
+  },
+  "Hero": {
+    "badge": "New: Multi-language ready",
+    "title": "Build your SaaS faster than ever",
+    "subtitle": "A clean, production-ready starter template with authentication pages, dashboard, pricing, and built-in internationalization.",
+    "ctaPrimary": "Start for free",
+    "ctaSecondary": "View pricing",
+    "note": "No credit card required."
+  },
+  "Features": {
+    "eyebrow": "Features",
+    "title": "Everything you need to launch",
+    "subtitle": "Carefully crafted building blocks so you can focus on your product, not boilerplate.",
+    "items": {
+      "fast": {
+        "title": "Fast by default",
+        "description": "Built on Next.js App Router for great performance and SEO out of the box."
+      },
+      "i18n": {
+        "title": "Multi-language",
+        "description": "Internationalization built in with next-intl. Add new locales in minutes."
+      },
+      "auth": {
+        "title": "Auth-ready pages",
+        "description": "Pre-built login and registration screens you can wire to any auth provider."
+      },
+      "dashboard": {
+        "title": "Dashboard layout",
+        "description": "A clean dashboard shell with sidebar navigation to kickstart your app."
+      },
+      "pricing": {
+        "title": "Pricing section",
+        "description": "Conversion-friendly pricing cards with monthly/yearly toggle-ready structure."
+      },
+      "stack": {
+        "title": "Modern stack",
+        "description": "TypeScript, Tailwind CSS, and a clean component structure you can extend."
+      }
+    }
+  },
+  "Pricing": {
+    "eyebrow": "Pricing",
+    "title": "Simple, transparent pricing",
+    "subtitle": "Choose a plan that fits your team. Upgrade anytime.",
+    "monthly": "Monthly",
+    "perMonth": "/month",
+    "popular": "Most popular",
+    "cta": "Get started",
+    "plans": {
+      "starter": {
+        "name": "Starter",
+        "price": "$0",
+        "description": "For individuals exploring the product.",
+        "features": ["1 project", "Basic analytics", "Community support", "Email support"]
+      },
+      "pro": {
+        "name": "Pro",
+        "price": "$19",
+        "description": "For growing teams that need more power.",
+        "features": ["Unlimited projects", "Advanced analytics", "Priority support", "Custom integrations"]
+      },
+      "business": {
+        "name": "Business",
+        "price": "$49",
+        "description": "For organizations with advanced needs.",
+        "features": ["Everything in Pro", "SSO & roles", "Dedicated manager", "SLA guarantee"]
+      }
+    }
+  },
+  "Auth": {
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Sign in to your account to continue.",
+    "registerTitle": "Create your account",
+    "registerSubtitle": "Start your free trial. No credit card required.",
+    "email": "Email address",
+    "password": "Password",
+    "name": "Full name",
+    "loginButton": "Sign in",
+    "registerButton": "Create account",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "registerLink": "Sign up",
+    "loginLink": "Sign in",
+    "forgotPassword": "Forgot password?"
+  },
+  "Dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back! Here's an overview of your workspace.",
+    "stats": {
+      "revenue": "Revenue",
+      "users": "Active users",
+      "conversion": "Conversion",
+      "growth": "Growth"
+    },
+    "recentActivity": "Recent activity",
+    "activityEmpty": "Connect your data source to see activity here.",
+    "sidebar": {
+      "overview": "Overview",
+      "projects": "Projects",
+      "customers": "Customers",
+      "settings": "Settings",
+      "backToHome": "Back to home"
+    }
+  },
+  "Footer": {
+    "tagline": "Build faster. Grow smarter.",
+    "product": "Product",
+    "company": "Company",
+    "legal": "Legal",
+    "about": "About",
+    "careers": "Careers",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "rights": "All rights reserved."
+  },
+  "LanguageSwitcher": {
+    "label": "Language"
+  }
+}

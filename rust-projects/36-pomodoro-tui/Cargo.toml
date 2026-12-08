@@ -1,0 +1,9 @@
+[package]
+name = "pomodoro-tui"
+version = "0.2.0"
+edition = "2021"
+
+[dependencies]
+tools-shared = { workspace = true }
+eframe = { version = "0.29", default-features = false, features = ["glow", "default_fonts"] }
+egui = "0.29"

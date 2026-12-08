@@ -1,0 +1,8 @@
+[package]
+name = "ascii-art"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tools-shared = { workspace = true }
+image = { workspace = true }

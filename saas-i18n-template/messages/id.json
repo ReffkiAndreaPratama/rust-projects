@@ -1,0 +1,132 @@
+{
+  "Metadata": {
+    "title": "Acme SaaS - Bangun lebih cepat, tumbuh lebih cerdas",
+    "description": "Template SaaS modern dengan dukungan multi-bahasa, siap untuk produk Anda berikutnya."
+  },
+  "Nav": {
+    "features": "Fitur",
+    "pricing": "Harga",
+    "dashboard": "Dasbor",
+    "login": "Masuk",
+    "register": "Mulai sekarang",
+    "brand": "Acme"
+  },
+  "Hero": {
+    "badge": "Baru: Siap multi-bahasa",
+    "title": "Bangun SaaS Anda lebih cepat dari sebelumnya",
+    "subtitle": "Template starter yang rapi dan siap produksi dengan halaman autentikasi, dasbor, harga, dan internasionalisasi bawaan.",
+    "ctaPrimary": "Mulai gratis",
+    "ctaSecondary": "Lihat harga",
+    "note": "Tanpa kartu kredit."
+  },
+  "Features": {
+    "eyebrow": "Fitur",
+    "title": "Semua yang Anda butuhkan untuk meluncur",
+    "subtitle": "Komponen yang dirancang dengan baik agar Anda bisa fokus pada produk, bukan boilerplate.",
+    "items": {
+      "fast": {
+        "title": "Cepat secara default",
+        "description": "Dibangun di atas Next.js App Router untuk performa dan SEO yang baik sejak awal."
+      },
+      "i18n": {
+        "title": "Multi-bahasa",
+        "description": "Internasionalisasi bawaan dengan next-intl. Tambah bahasa baru dalam hitungan menit."
+      },
+      "auth": {
+        "title": "Halaman auth siap pakai",
+        "description": "Layar login dan registrasi yang sudah jadi, siap dihubungkan ke provider auth apa pun."
+      },
+      "dashboard": {
+        "title": "Layout dasbor",
+        "description": "Shell dasbor yang bersih dengan navigasi sidebar untuk memulai aplikasi Anda."
+      },
+      "pricing": {
+        "title": "Bagian harga",
+        "description": "Kartu harga yang ramah konversi dengan struktur siap toggle bulanan/tahunan."
+      },
+      "stack": {
+        "title": "Stack modern",
+        "description": "TypeScript, Tailwind CSS, dan struktur komponen yang rapi dan mudah dikembangkan."
+      }
+    }
+  },
+  "Pricing": {
+    "eyebrow": "Harga",
+    "title": "Harga sederhana dan transparan",
+    "subtitle": "Pilih paket yang sesuai dengan tim Anda. Upgrade kapan saja.",
+    "monthly": "Bulanan",
+    "perMonth": "/bulan",
+    "popular": "Paling populer",
+    "cta": "Mulai sekarang",
+    "plans": {
+      "starter": {
+        "name": "Starter",
+        "price": "$0",
+        "description": "Untuk individu yang ingin mencoba produk.",
+        "features": ["1 proyek", "Analitik dasar", "Dukungan komunitas", "Dukungan email"]
+      },
+      "pro": {
+        "name": "Pro",
+        "price": "$19",
+        "description": "Untuk tim yang berkembang dan butuh lebih banyak fitur.",
+        "features": ["Proyek tanpa batas", "Analitik lanjutan", "Dukungan prioritas", "Integrasi kustom"]
+      },
+      "business": {
+        "name": "Business",
+        "price": "$49",
+        "description": "Untuk organisasi dengan kebutuhan lanjutan.",
+        "features": ["Semua di Pro", "SSO & peran", "Manajer khusus", "Jaminan SLA"]
+      }
+    }
+  },
+  "Auth": {
+    "loginTitle": "Selamat datang kembali",
+    "loginSubtitle": "Masuk ke akun Anda untuk melanjutkan.",
+    "registerTitle": "Buat akun Anda",
+    "registerSubtitle": "Mulai uji coba gratis. Tanpa kartu kredit.",
+    "email": "Alamat email",
+    "password": "Kata sandi",
+    "name": "Nama lengkap",
+    "loginButton": "Masuk",
+    "registerButton": "Buat akun",
+    "noAccount": "Belum punya akun?",
+    "haveAccount": "Sudah punya akun?",
+    "registerLink": "Daftar",
+    "loginLink": "Masuk",
+    "forgotPassword": "Lupa kata sandi?"
+  },
+  "Dashboard": {
+    "title": "Dasbor",
+    "welcome": "Selamat datang kembali! Berikut ringkasan workspace Anda.",
+    "stats": {
+      "revenue": "Pendapatan",
+      "users": "Pengguna aktif",
+      "conversion": "Konversi",
+      "growth": "Pertumbuhan"
+    },
+    "recentActivity": "Aktivitas terbaru",
+    "activityEmpty": "Hubungkan sumber data Anda untuk melihat aktivitas di sini.",
+    "sidebar": {
+      "overview": "Ringkasan",
+      "projects": "Proyek",
+      "customers": "Pelanggan",
+      "settings": "Pengaturan",
+      "backToHome": "Kembali ke beranda"
+    }
+  },
+  "Footer": {
+    "tagline": "Bangun lebih cepat. Tumbuh lebih cerdas.",
+    "product": "Produk",
+    "company": "Perusahaan",
+    "legal": "Legal",
+    "about": "Tentang",
+    "careers": "Karier",
+    "contact": "Kontak",
+    "privacy": "Privasi",
+    "terms": "Ketentuan",
+    "rights": "Hak cipta dilindungi."
+  },
+  "LanguageSwitcher": {
+    "label": "Bahasa"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "Metadata": {
+    "title": "Acme SaaS - Construye más rápido, crece mejor",
+    "description": "Una plantilla SaaS moderna con soporte multilingüe, lista para tu próximo producto."
+  },
+  "Nav": {
+    "features": "Funciones",
+    "pricing": "Precios",
+    "dashboard": "Panel",
+    "login": "Iniciar sesión",
+    "register": "Comenzar",
+    "brand": "Acme"
+  },
+  "Hero": {
+    "badge": "Nuevo: Listo para varios idiomas",
+    "title": "Construye tu SaaS más rápido que nunca",
+    "subtitle": "Una plantilla inicial limpia y lista para producción con páginas de autenticación, panel, precios e internacionalización integrada.",
+    "ctaPrimary": "Empieza gratis",
+    "ctaSecondary": "Ver precios",
+    "note": "No se requiere tarjeta de crédito."
+  },
+  "Features": {
+    "eyebrow": "Funciones",
+    "title": "Todo lo que necesitas para lanzar",
+    "subtitle": "Bloques bien diseñados para que te concentres en tu producto, no en el boilerplate.",
+    "items": {
+      "fast": {
+        "title": "Rápido por defecto",
+        "description": "Construido sobre Next.js App Router para un gran rendimiento y SEO desde el inicio."
+      },
+      "i18n": {
+        "title": "Multilingüe",
+        "description": "Internacionalización integrada con next-intl. Añade nuevos idiomas en minutos."
+      },
+      "auth": {
+        "title": "Páginas de auth listas",
+        "description": "Pantallas de inicio de sesión y registro listas para conectar con cualquier proveedor de auth."
+      },
+      "dashboard": {
+        "title": "Layout de panel",
+        "description": "Un panel limpio con navegación lateral para iniciar tu aplicación."
+      },
+      "pricing": {
+        "title": "Sección de precios",
+        "description": "Tarjetas de precios orientadas a la conversión con estructura lista para mensual/anual."
+      },
+      "stack": {
+        "title": "Stack moderno",
+        "description": "TypeScript, Tailwind CSS y una estructura de componentes limpia y extensible."
+      }
+    }
+  },
+  "Pricing": {
+    "eyebrow": "Precios",
+    "title": "Precios simples y transparentes",
+    "subtitle": "Elige un plan que se adapte a tu equipo. Mejora cuando quieras.",
+    "monthly": "Mensual",
+    "perMonth": "/mes",
+    "popular": "Más popular",
+    "cta": "Comenzar",
+    "plans": {
+      "starter": {
+        "name": "Starter",
+        "price": "$0",
+        "description": "Para personas que exploran el producto.",
+        "features": ["1 proyecto", "Analítica básica", "Soporte de la comunidad", "Soporte por email"]
+      },
+      "pro": {
+        "name": "Pro",
+        "price": "$19",
+        "description": "Para equipos en crecimiento que necesitan más potencia.",
+        "features": ["Proyectos ilimitados", "Analítica avanzada", "Soporte prioritario", "Integraciones personalizadas"]
+      },
+      "business": {
+        "name": "Business",
+        "price": "$49",
+        "description": "Para organizaciones con necesidades avanzadas.",
+        "features": ["Todo en Pro", "SSO y roles", "Gestor dedicado", "Garantía SLA"]
+      }
+    }
+  },
+  "Auth": {
+    "loginTitle": "Bienvenido de nuevo",
+    "loginSubtitle": "Inicia sesión en tu cuenta para continuar.",
+    "registerTitle": "Crea tu cuenta",
+    "registerSubtitle": "Comienza tu prueba gratuita. No se requiere tarjeta de crédito.",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "name": "Nombre completo",
+    "loginButton": "Iniciar sesión",
+    "registerButton": "Crear cuenta",
+    "noAccount": "¿No tienes una cuenta?",
+    "haveAccount": "¿Ya tienes una cuenta?",
+    "registerLink": "Regístrate",
+    "loginLink": "Inicia sesión",
+    "forgotPassword": "¿Olvidaste tu contraseña?"
+  },
+  "Dashboard": {
+    "title": "Panel",
+    "welcome": "¡Bienvenido de nuevo! Aquí tienes un resumen de tu espacio de trabajo.",
+    "stats": {
+      "revenue": "Ingresos",
+      "users": "Usuarios activos",
+      "conversion": "Conversión",
+      "growth": "Crecimiento"
+    },
+    "recentActivity": "Actividad reciente",
+    "activityEmpty": "Conecta tu fuente de datos para ver la actividad aquí.",
+    "sidebar": {
+      "overview": "Resumen",
+      "projects": "Proyectos",
+      "customers": "Clientes",
+      "settings": "Configuración",
+      "backToHome": "Volver al inicio"
+    }
+  },
+  "Footer": {
+    "tagline": "Construye más rápido. Crece mejor.",
+    "product": "Producto",
+    "company": "Empresa",
+    "legal": "Legal",
+    "about": "Acerca de",
+    "careers": "Carreras",
+    "contact": "Contacto",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "rights": "Todos los derechos reservados."
+  },
+  "LanguageSwitcher": {
+    "label": "Idioma"
+  }
+}

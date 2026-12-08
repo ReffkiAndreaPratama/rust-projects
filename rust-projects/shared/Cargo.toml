@@ -1,0 +1,8 @@
+[package]
+name = "tools-shared"
+version = "0.2.0"
+edition = "2021"
+description = "Helper bersama untuk semua project di rust-projects"
+
+[dependencies]
+ureq = { version = "2", default-features = false, features = ["tls", "charset", "gzip"] }

@@ -1,0 +1,12 @@
+[package]
+name = "hash-verifier-gui"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tools-shared = { workspace = true }
+eframe = { workspace = true }
+egui = { workspace = true }
+sha2 = "0.10"
+sha1 = "0.10"
+

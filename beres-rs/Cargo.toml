@@ -1,0 +1,17 @@
+[package]
+name = "beres-rs"
+version = "0.2.0"
+edition = "2021"
+description = "CLI untuk membereskan folder: statistik, pohon folder, cari duplikat, organize per kategori, dan bersih-bersih folder kosong"
+license = "MIT"
+
+[[bin]]
+name = "beres"
+path = "src/main.rs"
+
+[dependencies]
+# Sengaja kosong: project ini hanya memakai standard library.
+# Jadi tidak perlu download crate apa pun untuk build.
+
+[profile.release]
+opt-level = 3

@@ -1,0 +1,3 @@
+Halo dari Beres!
+File ini sengaja dibuat duplikat dengan backup/halo-copy.txt
+supaya perintah `beres dupe` punya sesuatu untuk ditemukan.

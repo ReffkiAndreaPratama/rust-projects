@@ -1,0 +1,12 @@
+[package]
+name = "audio-visualizer-gui"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tools-shared = { workspace = true }
+eframe = { workspace = true }
+egui = { workspace = true }
+rodio = { version = "0.20", features = ["mp3", "wav"] }
+image = { workspace = true }
+

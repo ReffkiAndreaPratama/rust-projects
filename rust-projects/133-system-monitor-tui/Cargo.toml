@@ -1,0 +1,10 @@
+[package]
+name = "system-monitor-tui"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tools-shared = { workspace = true }
+ratatui = { workspace = true }
+crossterm = { workspace = true }
+sysinfo = "0.30"

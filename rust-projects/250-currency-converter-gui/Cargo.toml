@@ -1,0 +1,10 @@
+[package]
+name = "currency-converter-gui"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tools-shared = { workspace = true }
+eframe = { workspace = true }
+egui = { workspace = true }
+

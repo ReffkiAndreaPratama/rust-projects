@@ -1,0 +1,12 @@
+[package]
+name = "ssl-checker"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tools-shared = { workspace = true }
+eframe = { workspace = true }
+egui = { workspace = true }
+native-tls = "0.2"
+x509-parser = "0.16"
+sha2 = "0.10"

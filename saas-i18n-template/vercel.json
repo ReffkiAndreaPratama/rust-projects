@@ -1,0 +1,4 @@
+vercel build_command=npm run build
+vercel dev_command=npm run dev
+vercel install_command=npm install
+vercel framework=nextjs

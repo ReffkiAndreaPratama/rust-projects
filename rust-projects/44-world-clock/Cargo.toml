@@ -1,0 +1,9 @@
+[package]
+name = "world-clock"
+version = "0.2.0"
+edition = "2021"
+
+[dependencies]
+tools-shared = { workspace = true }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+chrono-tz = "0.9"
