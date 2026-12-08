@@ -1,0 +1,71 @@
+# =============================================================================
+# Professional Projects Expert - root .gitignore
+# =============================================================================
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+.pnpm-store
+vendor/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Build outputs
+.next/
+.nuxt/
+.dist/
+dist/
+build/
+out/
+coverage/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+alerts.log
+monitoring.log
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+.env.test
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Runtime generated files
+cpu_chart.png
+mem_chart.png
+tasks.json
+rules.json
+
+# Godot generated cache
+.godot/
+.import/
+*.translation
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp
+*.tmp
+.tmp/
+temp/
