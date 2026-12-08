@@ -1,0 +1,26 @@
+# OS junk
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Rust build artifacts
+target/
+**/target/
+
+# Toolchain (local only, do not publish)
+/tools/
+
+# Local runtime data files
+*.txt
+*.json
+
+# Screencapture scratch
+screenshots/raw/
+
+# Binary outputs
+*.exe
+
+# User specific
+*.sln
+*.suo
+*.user
